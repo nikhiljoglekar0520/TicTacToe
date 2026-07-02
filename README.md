@@ -8,15 +8,15 @@ A modern **Tic Tac Toe** game developed using **Python** and **Pygame** featurin
 
 ### Home Screen
 
-![Home Screen](images/Home Screen.png)
+![Home Screen](images/home_screen.png)
 
 ### Gameplay
 
-![Gameplay](images/Gameplay Screen.png)
+![Gameplay](images/gameplay_screen.png)
 
 ### Winner Screen
 
-![Winner Screen](images/Winner Screen.png)
+![Winner Screen](images/winner_screen.png)
 
 ---
 
